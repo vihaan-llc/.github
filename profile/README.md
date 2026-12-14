@@ -20,6 +20,10 @@ The free seven-day trial starts when you accept the terms in your terminal. You 
 379a734b5a2780a94695de16c36656abf5a8e751901f15d77dc7b2e5426a65ec
 ```
 
+## Contact
+
+For business inquiries, partnerships or help evaluating Discern at your organization, email **[sales@discern-mcp.com](mailto:sales@discern-mcp.com)**.
+
 ## Legal
 
 Discern is proprietary software from Vihaan LLC. The [public evaluation agreement](https://github.com/vihaan-llc/discern/blob/main/EULA.md) permits one user to evaluate it on one Linux account on one machine. Production use requires a separate license. Please share the official download link. Redistribution and reverse engineering are restricted subject to applicable law. Third-party components remain under their respective licenses.
