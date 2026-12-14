@@ -7,3 +7,21 @@ Ask your agent where a feature starts, which services call it, or what a change 
 Discern indexes source directly, runs on your machine and connects to your agent through the Model Context Protocol (MCP).
 
 [Explore Discern](https://github.com/vihaan-llc/discern#discern) · [See an Android example](https://github.com/vihaan-llc/discern#follow-an-android-binder-call) · [Evaluation and licensing](https://github.com/vihaan-llc/discern#evaluation-and-licensing)
+
+## Try Discern
+
+[Download the Linux x86-64 preview](https://github.com/vihaan-llc/discern/releases/tag/v0.1.0-preview.3) · [Installation guide](https://github.com/vihaan-llc/discern#quick-start)
+
+The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
+
+**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.3` is
+
+```text
+379a734b5a2780a94695de16c36656abf5a8e751901f15d77dc7b2e5426a65ec
+```
+
+## Legal
+
+Discern is proprietary software from Vihaan LLC. The [public evaluation agreement](https://github.com/vihaan-llc/discern/blob/main/EULA.md) permits one user to evaluate it on one Linux account on one machine. Production use requires a separate license. Please share the official download link. Redistribution and reverse engineering are restricted subject to applicable law. Third-party components remain under their respective licenses.
+
+© 2026 Vihaan LLC · San Diego, California, USA. All rights reserved.
