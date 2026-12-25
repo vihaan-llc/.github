@@ -10,14 +10,14 @@ Discern indexes source directly, runs on your machine and connects to your agent
 
 ## Try Discern
 
-[Download the Linux x86-64 preview](https://github.com/vihaan-llc/discern/releases/tag/v0.1.0-preview.11) · [VS Code companion](https://github.com/vihaan-llc/discern#vs-code-companion) · [Installation guide](https://github.com/vihaan-llc/discern#quick-start)
+[Download the Linux x86-64 preview](https://github.com/vihaan-llc/discern/releases/tag/v0.1.0-preview.12) · [VS Code companion](https://github.com/vihaan-llc/discern#vs-code-companion) · [Installation guide](https://github.com/vihaan-llc/discern#quick-start)
 
 The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
 
-**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.11` is
+**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.12` is
 
 ```text
-f32ffcfbc78b5cf4c884b557ed98f98a1c2c3080788c08a4769229edb93e60b9
+a0ebffa6824c656ccba71b98ae30449a1bbb56062cc24d5aa9d89974ada39d27
 ```
 
 ## Contact
