@@ -10,7 +10,7 @@ Discern indexes source directly, runs on your machine and connects to your agent
 
 ## Try Discern
 
-[Download the Linux x86-64 preview](https://github.com/vihaan-llc/discern/releases/tag/v0.1.0-preview.14) · [VS Code companion](https://github.com/vihaan-llc/discern#vs-code-companion) · [Installation guide](https://github.com/vihaan-llc/discern#quick-start)
+[Latest verified release](https://github.com/vihaan-llc/discern/tree/latest) · [Linux x86-64 download](https://discern-mcp.com/latest/linux-x64) · [VS Code companion](https://github.com/vihaan-llc/discern#vs-code-companion) · [Installation guide](https://github.com/vihaan-llc/discern#quick-start)
 
 The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
 
