@@ -21,10 +21,10 @@ Discern indexes source directly, runs on your machine and connects to your agent
 
 The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
 
-**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.15` is
+**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.16` is
 
 ```text
-d445208db608935c3b0adf9c43c5414022d3a485ff1fa4dc508ebf493261d437
+c1bb04380ce45fb99bb4dc70a7e66286e1041cab8efce25c1e4a649473675525
 ```
 
 ## Contact
