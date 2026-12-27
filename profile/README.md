@@ -6,7 +6,14 @@ Ask your agent where a feature starts, which services call it, or what a change 
 
 Discern indexes source directly, runs on your machine and connects to your agent through the Model Context Protocol (MCP).
 
-[Explore Discern](https://github.com/vihaan-llc/discern#discern) · [See an Android example](https://github.com/vihaan-llc/discern#follow-an-android-binder-call) · [Evaluation and licensing](https://github.com/vihaan-llc/discern#evaluation-and-licensing)
+**[Visit discern-mcp.com](https://discern-mcp.com/)** · [Discern on GitHub](https://github.com/vihaan-llc/discern) · [All guides](https://discern-mcp.com/guides) · [Evaluation and licensing](https://github.com/vihaan-llc/discern#evaluation-and-licensing)
+
+## Discern in action
+
+- [We indexed AOSP in 32 minutes on a laptop](https://discern-mcp.com/blog/local-aosp-code-search) — See how we built the index and try seven searches against Android source.
+- [Discern vs. ripgrep, Codanna and Serena](https://discern-mcp.com/guides/compare) — Compare results on Android code search and call tracing.
+- [How to search a codebase by meaning](https://discern-mcp.com/guides/semantic-code-search) — Start with “Which app opens a link?” and follow the answer into the source.
+- [Benchmark your coding agent with and without Discern](https://discern-mcp.com/guides/evaluation) — Run the same task twice and compare accuracy, time and token use.
 
 ## Try Discern
 
