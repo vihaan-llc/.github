@@ -11,7 +11,7 @@ Discern indexes source directly, runs on your machine and connects to your agent
 ## Discern in action
 
 - [We indexed AOSP in 32 minutes on a laptop](https://discern-mcp.com/blog/local-aosp-code-search) — See how we built the index and try seven searches against Android source.
-- [Discern vs. ripgrep, Codanna and Serena](https://discern-mcp.com/guides/compare) — Compare results on Android code search and call tracing.
+- [Android code search and call tracing](https://discern-mcp.com/guides/compare) — See how the same engineering questions were answered across tools.
 - [How to search a codebase by meaning](https://discern-mcp.com/guides/semantic-code-search) — Start with “Which app opens a link?” and follow the answer into the source.
 - [Benchmark your coding agent with and without Discern](https://discern-mcp.com/guides/evaluation) — Run the same task twice and compare accuracy, time and token use.
 
@@ -21,10 +21,10 @@ Discern indexes source directly, runs on your machine and connects to your agent
 
 The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
 
-**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.18` is
+**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.19` is
 
 ```text
-72f2d5a56145d8a91e3492f4a6e5173527d460cf1f1a666a8de916e2f0dab06c
+830a630c6130d79449356334395e970b5ebdc9bb703b57abd75d62ac1a589cf5
 ```
 
 ## Contact
