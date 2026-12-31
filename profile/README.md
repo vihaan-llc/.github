@@ -29,6 +29,8 @@ The free seven-day trial starts when you accept the terms in your terminal. You 
 
 ## Contact
 
+For private product or licensing help, visit [Discern support](https://discern-mcp.com/support) or email [support@discern-mcp.com](mailto:support@discern-mcp.com).
+
 For business inquiries, partnerships or help evaluating Discern at your organization, email **[sales@discern-mcp.com](mailto:sales@discern-mcp.com)**.
 
 ## Legal
