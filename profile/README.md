@@ -21,10 +21,10 @@ Discern indexes source directly, runs on your machine and connects to your agent
 
 The free seven-day trial starts when you accept the terms in your terminal. You can evaluate Discern offline without an invitation, email confirmation, payment or online registration.
 
-**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.29` is
+**Release verification** · The SHA-256 fingerprint of the public signing key for `v0.1.0-preview.30` is
 
 ```text
-fcd418155b374472717b2e1fbf4372f7d4e53211e64fcb28aa88d1c9471c8ec8
+354c0994e6caff859bdd97e91a01918296eb0923203c52639c6c637d6e3c095e
 ```
 
 ## Contact
@@ -33,6 +33,6 @@ For business inquiries, partnerships or help evaluating Discern at your organiza
 
 ## Legal
 
-Discern is proprietary software from Vihaan LLC. The [public evaluation agreement](https://github.com/vihaan-llc/discern/blob/main/EULA.md) permits one user to evaluate it on one Linux account on one machine. Production use requires a separate license. Please share the official download link. Redistribution and reverse engineering are restricted subject to applicable law. Third-party components remain under their respective licenses.
+Discern is proprietary software from Vihaan LLC. The [public evaluation agreement](https://github.com/vihaan-llc/discern/blob/main/EULA.md) permits one user to evaluate it on one Linux account on one machine. Production use requires a [commercial license](https://discern-mcp.com/pricing). Please share the official download link. Redistribution and reverse engineering are restricted subject to applicable law. Third-party components remain under their respective licenses.
 
 © 2026 Vihaan LLC · San Diego, California, USA. All rights reserved.
